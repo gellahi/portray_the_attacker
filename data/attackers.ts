@@ -3,7 +3,6 @@ export interface Artifact {
   description: string;
   imagePath: string;
   imageAlt: string;
-  imagePrompt: string;
 }
 
 export interface TimelineStep {
@@ -45,23 +44,20 @@ export const attackers: AttackerProfile[] = [
       {
         title: "Protest Manifesto Banner",
         description: "A stylized digital banner displaying the group's demands and political message",
-        imagePath: "/public/artifacts/hacktivist_manifesto.png",
-        imageAlt: "Stylized protest manifesto banner in minimal flat illustration style",
-        imagePrompt: "Minimal flat illustration of a protest manifesto banner with bold typography and subtle cyber-aesthetic, digital activism theme"
+        imagePath: "/artifacts/hacktivist_manifesto.png",
+        imageAlt: "Stylized protest manifesto banner in minimal flat illustration style"
       },
       {
         title: "Leaked Communication Email",
         description: "Mock email communication showing coordination between activist members",
-        imagePath: "/public/artifacts/hacktivist_email.png",
-        imageAlt: "Stylized email interface showing protest coordination with dummy addresses",
-        imagePrompt: "Clean email interface mockup with protest coordination message, anonymous sender names, minimalist design"
+        imagePath: "/artifacts/hacktivist_email.png",
+        imageAlt: "Stylized email interface showing protest coordination with dummy addresses"
       },
       {
         title: "DDoS Traffic Spike Infographic",
         description: "Visual representation of orchestrated traffic surge during the protest action",
-        imagePath: "/public/artifacts/hacktivist_traffic.png",
-        imageAlt: "Traffic spike graph showing DDoS pattern in infographic style",
-        imagePrompt: "Infographic showing traffic spike graph with dramatic increase, clean data visualization style, cyber protest theme"
+        imagePath: "/artifacts/hacktivist_traffic.png",
+        imageAlt: "Traffic spike graph showing DDoS pattern in infographic style"
       }
     ],
     simulationConfig: {
@@ -104,23 +100,20 @@ export const attackers: AttackerProfile[] = [
       {
         title: "Ransomware Payment Demand",
         description: "Mock ransom note with cryptocurrency wallet address and countdown timer",
-        imagePath: "/public/artifacts/cybercriminal_ransom.png",
-        imageAlt: "Ransomware payment demand screen with countdown timer and Bitcoin address",
-        imagePrompt: "Dark themed ransomware payment screen with countdown timer, Bitcoin wallet address, threatening but fictional text, digital crime aesthetic"
+        imagePath: "/artifacts/cybercriminal_ransom.png",
+        imageAlt: "Ransomware payment demand screen with countdown timer and Bitcoin address"
       },
       {
         title: "Stolen Credit Card Database",
         description: "Fictional database export showing structure of harvested payment card data",
-        imagePath: "/public/artifacts/cybercriminal_cards.png",
-        imageAlt: "Database table mockup showing columns for stolen credit card information",
-        imagePrompt: "Spreadsheet or database interface showing credit card data columns with dummy numbers, dark web marketplace aesthetic"
+        imagePath: "/artifacts/cybercriminal_cards.png",
+        imageAlt: "Database table mockup showing columns for stolen credit card information"
       },
       {
         title: "Phishing Landing Page",
         description: "Replica login page designed to harvest user credentials",
-        imagePath: "/public/artifacts/cybercriminal_phish.png",
-        imageAlt: "Fake login page mimicking a legitimate banking website",
-        imagePrompt: "Realistic but fictional bank login page with subtle warning signs, credential harvesting theme, professional yet deceptive design"
+        imagePath: "/artifacts/cybercriminal_phish.png",
+        imageAlt: "Fake login page mimicking a legitimate banking website"
       }
     ],
     simulationConfig: {
@@ -163,23 +156,20 @@ export const attackers: AttackerProfile[] = [
       {
         title: "Unauthorized Database Query Log",
         description: "Audit trail showing excessive and suspicious data access patterns",
-        imagePath: "/public/artifacts/insider_querylogs.png",
-        imageAlt: "Database audit log showing repeated unauthorized queries to sensitive tables",
-        imagePrompt: "Terminal or log viewer showing database queries with timestamps, user IDs, suspicious access patterns highlighted"
+        imagePath: "/artifacts/insider_querylogs.png",
+        imageAlt: "Database audit log showing repeated unauthorized queries to sensitive tables"
       },
       {
         title: "USB Drive File Transfer",
         description: "Security camera still or file transfer log showing data moved to removable media",
-        imagePath: "/public/artifacts/insider_usb.png",
-        imageAlt: "File explorer window showing documents being copied to external USB drive",
-        imagePrompt: "File explorer interface showing large file transfers to USB drive, metadata visible, corporate theft theme"
+        imagePath: "/artifacts/insider_usb.png",
+        imageAlt: "File explorer window showing documents being copied to external USB drive"
       },
       {
         title: "Email to Competitor",
         description: "Intercepted communication containing proprietary information sent to external party",
-        imagePath: "/public/artifacts/insider_email.png",
-        imageAlt: "Email client showing sensitive document attachment being sent to competitor",
-        imagePrompt: "Email composition window with attachment of confidential files, external recipient address, corporate espionage aesthetic"
+        imagePath: "/artifacts/insider_email.png",
+        imageAlt: "Email client showing sensitive document attachment being sent to competitor"
       }
     ],
     simulationConfig: {
@@ -222,23 +212,20 @@ export const attackers: AttackerProfile[] = [
       {
         title: "SCADA System Breach Alert",
         description: "Industrial control system dashboard showing unauthorized access and parameter changes",
-        imagePath: "/public/artifacts/cyberterrorist_scada.png",
-        imageAlt: "SCADA control panel with red warning indicators showing unauthorized modifications",
-        imagePrompt: "Industrial control system interface with red alert indicators, pressure gauges, temperature controls, critical infrastructure theme"
+        imagePath: "/artifacts/cyberterrorist_scada.png",
+        imageAlt: "SCADA control panel with red warning indicators showing unauthorized modifications"
       },
       {
         title: "Propaganda Video Thumbnail",
         description: "Screenshot of extremist recruitment and threat video posted online",
-        imagePath: "/public/artifacts/cyberterrorist_propaganda.png",
-        imageAlt: "Video thumbnail showing masked figure with threatening text overlay",
-        imagePrompt: "Dark themed video thumbnail with masked silhouette, threatening but non-specific text, extremist aesthetic without real symbols"
+        imagePath: "/artifacts/cyberterrorist_propaganda.png",
+        imageAlt: "Video thumbnail showing masked figure with threatening text overlay"
       },
       {
         title: "Destructive Malware Code Sample",
         description: "Harmless pseudocode representing malware designed to corrupt critical system files",
-        imagePath: "/public/artifacts/cyberterrorist_malware.png",
-        imageAlt: "Code editor showing destructive malware logic with file deletion loops",
-        imagePrompt: "Code editor interface showing pseudocode with destructive operations, dark theme, malicious logic visible but fictional"
+        imagePath: "/artifacts/cyberterrorist_malware.png",
+        imageAlt: "Code editor showing destructive malware logic with file deletion loops"
       }
     ],
     simulationConfig: {
@@ -281,23 +268,20 @@ export const attackers: AttackerProfile[] = [
       {
         title: "Default Admin Panel Login",
         description: "Screenshot showing successful login using commonly known default credentials",
-        imagePath: "/public/artifacts/scriptkiddie_admin.png",
-        imageAlt: "Admin login panel with default username and password visible",
-        imagePrompt: "Simple admin login interface showing 'admin/admin' credentials, success message, unsecured system theme"
+        imagePath: "/artifacts/scriptkiddie_admin.png",
+        imageAlt: "Admin login panel with default username and password visible"
       },
       {
         title: "Automated Scan Results",
         description: "Output from freely available vulnerability scanning tool showing discovered weaknesses",
-        imagePath: "/public/artifacts/scriptkiddie_scan.png",
-        imageAlt: "Terminal window showing nmap or similar scan results with open ports",
-        imagePrompt: "Terminal interface with network scan results, open ports listed, vulnerability scanner output, beginner hacker aesthetic"
+        imagePath: "/artifacts/scriptkiddie_scan.png",
+        imageAlt: "Terminal window showing nmap or similar scan results with open ports"
       },
       {
         title: "Website Defacement Screenshot",
         description: "Before/after comparison of simple homepage vandalism with hacker alias",
-        imagePath: "/public/artifacts/scriptkiddie_defaced.png",
-        imageAlt: "Defaced website showing replaced content with hacker signature",
-        imagePrompt: "Split screen showing normal website and vandalized version with 'Hacked by XYZ' message, juvenile defacement style"
+        imagePath: "/artifacts/scriptkiddie_defaced.png",
+        imageAlt: "Defaced website showing replaced content with hacker signature"
       }
     ],
     simulationConfig: {
@@ -340,23 +324,20 @@ export const attackers: AttackerProfile[] = [
       {
         title: "Zero-Day Exploit Chain",
         description: "Technical diagram of multi-stage vulnerability exploitation sequence",
-        imagePath: "/public/artifacts/nationstate_zeroday.png",
-        imageAlt: "Technical flowchart showing multi-stage exploit chain with privilege escalation",
-        imagePrompt: "Professional security diagram showing exploit chain steps, vulnerability names, privilege escalation flow, APT sophistication"
+        imagePath: "/artifacts/nationstate_zeroday.png",
+        imageAlt: "Technical flowchart showing multi-stage exploit chain with privilege escalation"
       },
       {
         title: "Covert Communication Protocol",
         description: "Network traffic pattern showing disguised command and control communications",
-        imagePath: "/public/artifacts/nationstate_c2.png",
-        imageAlt: "Network traffic visualization showing encrypted C2 communications hidden in legitimate protocols",
-        imagePrompt: "Network packet analysis interface showing encrypted traffic patterns, steganography indicators, covert channel visualization"
+        imagePath: "/artifacts/nationstate_c2.png",
+        imageAlt: "Network traffic visualization showing encrypted C2 communications hidden in legitimate protocols"
       },
       {
         title: "Stolen Defense Blueprints",
         description: "Mockup of classified technical schematics exfiltrated over months",
-        imagePath: "/public/artifacts/nationstate_blueprints.png",
-        imageAlt: "Technical blueprint or schematic with 'CLASSIFIED' watermark showing stolen intellectual property",
-        imagePrompt: "Technical engineering blueprint with classification markings, redacted sections, defense contractor aesthetic, stolen IP theme"
+        imagePath: "/artifacts/nationstate_blueprints.png",
+        imageAlt: "Technical blueprint or schematic with 'CLASSIFIED' watermark showing stolen intellectual property"
       }
     ],
     simulationConfig: {
@@ -392,3 +373,5 @@ export const attackers: AttackerProfile[] = [
 export function getAttackerById(id: string): AttackerProfile | undefined {
   return attackers.find(attacker => attacker.id === id);
 }
+
+
